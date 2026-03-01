@@ -1,0 +1,103 @@
+* {
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.main {
+    width: 100vw;
+    height: 100vh;
+    background-image: url(../image/רקע\ סיימון\ משחק1.jpg);
+    background-size: cover;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
+.st {
+    height: 30vh;
+    margin-left: 2vw;
+}
+
+.main2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 20vw;
+    height: 20vw;
+    margin-top: -20vh;
+    margin-left: 2vw;
+}
+
+.s {
+    width: 8vw;
+    font-size: 1.3em;
+    padding: 1vh;
+    border-radius: 1vh;
+    background-color: rgb(66, 111, 202);
+    color: white;
+    font-weight: bold;
+}
+
+.tow {
+    margin-left: 3vw;
+}
+
+.start {
+    width: 20vw;
+    font-size: 1.8em;
+    margin-bottom: 30vh;
+}
+
+.sim {
+    width: 9vw;
+    height: 9vw;
+    margin: 0.5vw;
+}
+
+
+.a {
+    background-image: url(../image/A.png);
+    background-size: contain;
+}
+
+.b {
+    background-image: url(../image/B.png);
+    background-size: cover;
+}
+
+.c {
+    background-image: url(../image/C.png);
+    background-size: cover;
+}
+
+.d {
+    background-image: url(../image/d.png);
+    background-size: cover;
+}
+
+.fail {
+    background-color: rgba(0, 0, 0, 0.651);
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    z-index: 10;
+    display: grid;
+    place-content: center;
+    gap: 2vh;
+    display: none;
+}
+
+.im {
+    background-image: url(../image/gameover.webp);
+    background-size: cover;
+    width: 25vw;
+    height: 25vw;
+}
+
+.try{
+    width: 10vw;
+}
+.tt {
+    text-align: center;
+}
